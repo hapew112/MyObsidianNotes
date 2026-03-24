@@ -27,31 +27,31 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026 통신공학 1/2026-03-17 통신공학 1.md",
+                "file": "2026 HDL 설계/2026-03-24 HDL설계.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-03-17 통신공학 1"
+              "title": "2026-03-24 HDL설계"
             }
           }
         ],
         "currentTab": 1
       },
       {
-        "id": "bf596ed7a571379a",
+        "id": "416447945ca09848",
         "type": "tabs",
         "children": [
           {
-            "id": "7f2c6527cc7dc8b2",
+            "id": "0ce37d0a12443c82",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "2026 통신공학 1/온라인강의자료(2장3장).pdf"
+                "file": "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf"
               },
               "icon": "lucide-file-text",
-              "title": "온라인강의자료(2장3장)"
+              "title": "ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL)"
             }
           }
         ]
@@ -229,13 +229,14 @@
   },
   "active": "844158a9e665ccd4",
   "lastOpenFiles": [
-    "2026 통신공학 1/무제.md",
-    "2026 통신공학 1/2026-03-17 통신공학 1.md",
-    "2026 통신공학 1/온라인강의자료(2장3장).pdf",
-    "2026 HDL 설계/2026 03 17 HDL 설계.md",
-    "2026 통신공학 1",
-    "2026 HDL 설계",
     "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf",
-    "2026 HDL 설계/무제.base"
+    "2026 HDL 설계/2026-03-24 HDL설계.md",
+    "2026 HDL 설계/2026 03 17 HDL 설계.md",
+    "2026 HDL 설계/무제.base",
+    "2026 통신공학 1/2026-03-17 통신공학 1.md",
+    "2026 통신공학 1/무제.md",
+    "2026 통신공학 1/온라인강의자료(2장3장).pdf",
+    "2026 통신공학 1",
+    "2026 HDL 설계"
   ]
 }
