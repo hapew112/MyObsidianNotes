@@ -63,24 +63,6 @@
           }
         ],
         "currentTab": 2
-      },
-      {
-        "id": "d1e2bea58b6c072c",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "abe5e5247ffd8480",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "2026 PLC 설계/0. 강의노트 - 통합본.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "0. 강의노트 - 통합본"
-            }
-          }
-        ]
       }
     ],
     "direction": "vertical"
@@ -253,7 +235,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7ca839a0a00ddd93",
+  "active": "568da04cfde39eea",
   "lastOpenFiles": [
     "2026 PLC 설계/Pasted image 20260326144906.png",
     "2026 PLC 설계/Pasted image 20260326144501.png",
