@@ -33,8 +33,7 @@
               "title": "ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL)"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "2720cc173e21f20d",
@@ -225,10 +224,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7ca839a0a00ddd93",
+  "active": "dfeb944641c2cd7e",
   "lastOpenFiles": [
-    "2026 HDL 설계/2026-03-31 HDL 설계.md",
     "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf",
+    "2026 HDL 설계/2026-03-31 HDL 설계.md",
     "2026 HDL 설계/2026-03-24 HDL설계.md",
     "2026 PLC 설계/2026-03-26 PLC 수업 총 정리.md",
     "2026 PLC 설계/Pasted image 20260326144115.png",
