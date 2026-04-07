@@ -4,39 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "11e6607884859f87",
+        "id": "44365865feaf70fa",
         "type": "tabs",
         "children": [
           {
-            "id": "c967b0ba90b48ddc",
+            "id": "4efe16e096bf5bcf",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026 HDL 설계/2026-04-07 HDL 설계.md",
+                "file": "2026 통신공학 1/2026-04-07 통신공학.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-04-07 HDL 설계"
+              "title": "2026-04-07 통신공학"
             }
           }
         ]
       },
       {
-        "id": "959da31098d205ca",
+        "id": "5df86226f61705ac",
         "type": "tabs",
         "children": [
           {
-            "id": "72fe3968e68e9e76",
+            "id": "f7cb46f7a2e3426b",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf"
+                "file": "2026 통신공학 1/온라인강의자료(2장3장).pdf"
               },
               "icon": "lucide-file-text",
-              "title": "ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL)"
+              "title": "온라인강의자료(2장3장)"
             }
           }
         ]
@@ -212,12 +212,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c967b0ba90b48ddc",
+  "active": "4efe16e096bf5bcf",
   "lastOpenFiles": [
-    "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf",
-    "2026 HDL 설계/2026-04-07 HDL 설계.md",
-    "2026 HDL 설계/2026 03 17 HDL 설계.md",
+    "Pasted image 20260407161716.png",
     "2026 통신공학 1/온라인강의자료(2장3장).pdf",
+    "2026 통신공학 1/2026-04-07 통신공학.md",
+    "2026 HDL 설계/2026-04-07 HDL 설계.md",
+    "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf",
+    "2026 HDL 설계/2026 03 17 HDL 설계.md",
     "2026 통신공학 1/2026-04-02.md",
     "2026 통신공학 1/2026-03-24 통신공학.md",
     "2026 통신공학 1/Pasted image 20260402170536.png",
