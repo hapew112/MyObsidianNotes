@@ -24,11 +24,11 @@
         ]
       },
       {
-        "id": "ad7fbb9085502024",
+        "id": "959da31098d205ca",
         "type": "tabs",
         "children": [
           {
-            "id": "273159953e8b1bf5",
+            "id": "72fe3968e68e9e76",
             "type": "leaf",
             "state": {
               "type": "pdf",
@@ -212,10 +212,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "273159953e8b1bf5",
+  "active": "c967b0ba90b48ddc",
   "lastOpenFiles": [
-    "2026 HDL 설계/2026-04-07 HDL 설계.md",
     "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf",
+    "2026 HDL 설계/2026-04-07 HDL 설계.md",
     "2026 HDL 설계/2026 03 17 HDL 설계.md",
     "2026 통신공학 1/온라인강의자료(2장3장).pdf",
     "2026 통신공학 1/2026-04-02.md",
