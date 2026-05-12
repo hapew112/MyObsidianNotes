@@ -40,24 +40,6 @@
             }
           }
         ]
-      },
-      {
-        "id": "f0e29f6ad23df744",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "dbaf6132e093a80d",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "2026 통신공학 1/5장.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "5장"
-            }
-          }
-        ]
       }
     ],
     "direction": "vertical"
@@ -230,10 +212,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "afefc21740b25d8d",
+  "active": "6f0405d4de4daf53",
   "lastOpenFiles": [
-    "2026 통신공학 1/2026-05-12 통신공학.md",
     "2026 통신공학 1/6장.pdf",
+    "2026 통신공학 1/2026-05-12 통신공학.md",
     "2026 통신공학 1/5장.pdf",
     "2026 통신공학 1/온라인강의자료(2장3장).pdf",
     "2026 HDL 설계/2026-05-12 HDL 설계.md",
