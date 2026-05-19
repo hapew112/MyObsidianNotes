@@ -4,21 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "dd86dde44baa29f4",
+        "id": "266079ded475d73f",
         "type": "tabs",
         "children": [
           {
-            "id": "f27958a4e0926e41",
+            "id": "6f331afee54e2d6e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026 HDL 설계/2026-05-19 HDL 설계.md",
+                "file": "2026 통신공학 1/2026_05_19 통신공학.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-05-19 HDL 설계"
+              "title": "2026_05_19 통신공학"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ea36d3132e2d44da",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c1fab6dfcd0113f1",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "2026 통신공학 1/6장.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "6장"
             }
           }
         ]
@@ -194,50 +212,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "floating": {
-    "id": "06124f0cfd86c2d7",
-    "type": "floating",
-    "children": [
-      {
-        "id": "ce8c40a3bf0b0952",
-        "type": "window",
-        "children": [
-          {
-            "id": "022f73cea557eb5b",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "e6d97f9ea13000b1",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL)"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 0,
-        "y": 0,
-        "width": 768,
-        "height": 912,
-        "maximize": false,
-        "zoom": -0.5
-      }
-    ]
-  },
-  "active": "911d75691bae2b37",
+  "active": "6f331afee54e2d6e",
   "lastOpenFiles": [
-    "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf",
+    "2026 통신공학 1/6장.pdf",
+    "2026 통신공학 1/2026_05_19 통신공학.md",
     "2026 HDL 설계/2026-05-19 HDL 설계.md",
+    "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf",
     "2026 HDL 설계/2026-05-12 HDL 설계.md",
     "2026 통신공학 1/2026-05-12 통신공학.md",
-    "2026 통신공학 1/6장.pdf",
     "2026 통신공학 1/5장.pdf",
     "2026 통신공학 1/온라인강의자료(2장3장).pdf",
     "2026 HDL 설계/무제.base",
