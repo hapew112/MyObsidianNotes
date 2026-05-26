@@ -4,39 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "266079ded475d73f",
+        "id": "0e282fd280a8ecd0",
         "type": "tabs",
         "children": [
           {
-            "id": "6f331afee54e2d6e",
+            "id": "2904740c11546edd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026 통신공학 1/2026_05_19 통신공학.md",
+                "file": "2026 HDL 설계/2026_05_26.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026_05_19 통신공학"
+              "title": "2026_05_26"
             }
           }
         ]
       },
       {
-        "id": "ea36d3132e2d44da",
+        "id": "415bc6fe904b1210",
         "type": "tabs",
         "children": [
           {
-            "id": "c1fab6dfcd0113f1",
+            "id": "1f3a7d9025964814",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "2026 통신공학 1/6장.pdf"
+                "file": "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf"
               },
               "icon": "lucide-file-text",
-              "title": "6장"
+              "title": "ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL)"
             }
           }
         ]
@@ -212,16 +212,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6f331afee54e2d6e",
+  "active": "2904740c11546edd",
   "lastOpenFiles": [
+    "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf",
+    "2026 HDL 설계/2026_05_26.md",
+    "2026 통신공학 1/2026_05_19 통신공학.md",
     "Pasted image 20260519165158.png",
     "Pasted image 20260519164724.png",
     "Pasted image 20260519163046.png",
     "Pasted image 20260519163024.png",
     "2026 통신공학 1/6장.pdf",
-    "2026 통신공학 1/2026_05_19 통신공학.md",
     "2026 HDL 설계/2026-05-19 HDL 설계.md",
-    "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf",
     "2026 HDL 설계/2026-05-12 HDL 설계.md",
     "2026 통신공학 1/2026-05-12 통신공학.md",
     "2026 통신공학 1/5장.pdf",
@@ -238,7 +239,6 @@
     "Pasted image 20260421162920.png",
     "Pasted image 20260421162754.png",
     "Pasted image 20260421162336.png",
-    "Pasted image 20260421161629.png",
     "2026 통신공학 1/무제.md",
     "2026 통신공학 1/Fourier_Modulation_Engineering.pdf",
     "무제.md",
