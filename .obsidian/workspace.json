@@ -212,51 +212,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "floating": {
-    "id": "3851f5382f5cc126",
-    "type": "floating",
-    "children": [
-      {
-        "id": "83566c1eb8f9f7dc",
-        "type": "window",
-        "children": [
-          {
-            "id": "be114a20fd6ecf9d",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "5bc8cbbffb534367",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL)"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 768,
-        "y": 0,
-        "width": 768,
-        "height": 912,
-        "maximize": false,
-        "zoom": -0.5
-      }
-    ]
-  },
   "active": "2904740c11546edd",
   "lastOpenFiles": [
+    "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf",
+    "2026 HDL 설계/2026_06_02 HDL 설계.md",
     "Pasted image 20260602134734.png",
     "Pasted image 20260602134641.png",
     "Pasted image 20260602134545.png",
     "Pasted image 20260602134538.png",
-    "2026 HDL 설계/ALTERA MAX+Plus II를 사용한 디지털 논리회로 설계(VHDL).pdf",
-    "2026 HDL 설계/2026_06_02 HDL 설계.md",
     "2026 HDL 설계/~$L_과제7_최종.docx",
     "2026 HDL 설계/HDL_과제7_최종.docx",
     "2026 HDL 설계/스크린샷 2026-05-26 224827.png",
@@ -271,7 +234,6 @@
     "2026 통신공학 1/2026_05_19 통신공학.md",
     "Pasted image 20260519165158.png",
     "Pasted image 20260519164724.png",
-    "Pasted image 20260519163046.png",
     "2026 HDL 설계/2026-05-19 HDL 설계.md",
     "2026 HDL 설계/2026-05-12 HDL 설계.md",
     "2026 통신공학 1/2026-05-12 통신공학.md",
