@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026_08월 파이썬 강의/2026_08_10.md",
+                "file": "2026_08월 파이썬 강의/2026_08_11 파이썬 강의.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026_08_10"
+              "title": "2026_08_11 파이썬 강의"
             }
           }
         ]
@@ -196,10 +196,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2904740c11546edd",
+  "active": "7ca839a0a00ddd93",
   "lastOpenFiles": [
-    "2026 HDL 설계/2026_06_02 HDL 설계.md",
+    "2026_08월 파이썬 강의/Obsidian_Python_조건문_기초_정리.md",
     "2026_08월 파이썬 강의/2026_08_10.md",
+    "2026_08월 파이썬 강의/2026_08_11 파이썬 강의.md",
+    "2026 HDL 설계/2026_06_02 HDL 설계.md",
     "2026_08월 파이썬 강의",
     "Pasted image 20260602143946.png",
     "Pasted image 20260602143342.png",
@@ -241,8 +243,6 @@
     "2026 PLC 설계/2026-03-26 PLC 수업 총 정리.md",
     "2026 HDL 설계/2026 03 17 HDL 설계.md",
     "2026 통신공학 1/2026-03-24 통신공학.md",
-    "2026 HDL 설계/2026-03-31 HDL 설계.md",
-    "2026 HDL 설계/2026-03-24 HDL설계.md",
-    "2026-03-26_PLC 총정리본.md"
+    "2026 HDL 설계/2026-03-31 HDL 설계.md"
   ]
 }
